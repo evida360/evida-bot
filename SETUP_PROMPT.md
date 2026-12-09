@@ -1,5 +1,7 @@
 # Set up Evida BOT with a coding agent
 
+> The source code, images and releases are not published in this repository yet, so these prompts do not work until they are.
+
 Prefer no self-hosting? Use [Evida BOT](https://bot.evida.ir).
 Otherwise, copy the relevant prompt below into a coding agent.
 

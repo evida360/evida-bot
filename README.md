@@ -1,8 +1,15 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/evida-bot-icon-dark.svg">
+    <img src="./assets/evida-bot-icon-light.svg" alt="Evida BOT" width="120">
+  </picture>
+</p>
+
 # Evida BOT
 
 > This repository holds the Evida BOT documentation for now. The source code, images and releases will be published here later, so the commands below that need a source checkout or published images do not work yet.
 
-[English](./README.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md)
+English | [فارسی](./README.fa.md)
 
 Evida BOT is an open source, self-hosted alternative to Grok Bot.
 
@@ -324,10 +331,6 @@ See CONTRIBUTING.md for the development workflow and test matrix.
 
 ## Documentation
 
-Chinese guides cover [self-hosting](./docs/zh-CN/self-host.md), [models](./docs/zh-CN/self-host-models.md),
-[backups](./docs/zh-CN/self-host-backups.md), [upgrading](./docs/zh-CN/self-host-upgrading.md), and
-[restricted networks](./docs/zh-CN/self-host-restricted-network.md).
-
 - [Self-hosting](./docs/self-host.md)
 - [Self-host configuration](./docs/self-host-configuration.md)
 - [Self-host secrets](./docs/self-host-secrets.md)
@@ -336,7 +339,7 @@ Chinese guides cover [self-hosting](./docs/zh-CN/self-host.md), [models](./docs/
 - [Tools and integrations](./docs/self-host-integrations.md)
 - [Computer providers](./docs/self-host-sandbox-providers.md)
 - [Docker computers](./docs/self-host-docker-computers.md)
-- [Kubernetes / k3s installation](./docs/self-host-kubernetes.md) ([한국어](./docs/ko-KR/self-host-kubernetes.md))
+- [Kubernetes / k3s installation](./docs/self-host-kubernetes.md)
 - [Storage and encryption](./docs/self-host-storage.md)
 - [Production deployment](./docs/self-host-production.md)
 - [Backup and restore](./docs/self-host-backups.md)
@@ -374,6 +377,6 @@ Evida BOT is licensed under the [Apache License 2.0](./LICENSE).
 
 ## Based on Rakazo
 
-Evida BOT is a modified fork of [Rakazo](https://github.com/elie222/rakazo), licensed under the Apache License 2.0. It is not affiliated with or endorsed by the Rakazo project. See [NOTICE](./NOTICE) and [docs/evida/fork-changes.md](./docs/evida/fork-changes.md).
+Evida BOT is a modified fork of [Rakazo](https://github.com/elie222/rakazo), licensed under the Apache License 2.0. It is not affiliated with or endorsed by the Rakazo project. See [NOTICE](./NOTICE).
 
 Names and logos: Evida and Evida BOT are the owner's marks; Rakazo is named only to identify the upstream project.

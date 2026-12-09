@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140" role="img" aria-label="Evida BOT">
+  <!-- Evida BOT, from Logo-kit/bot-motion-kit.html: same shell outline and eye placement. -->
+  <path d="M80 7 C123 7 151 31 151 70 C151 109 123 133 80 133 C37 133 9 109 9 70 C9 31 37 7 80 7 Z" fill="none" stroke="#f7f8fb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="44" cy="61" rx="11.5" ry="16" fill="#43f394"/>
+  <ellipse cx="116" cy="61" rx="11.5" ry="16" fill="#43f394"/>
+</svg>
